@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cairo:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --color-brand-bg: #faf8f5;
+  --color-brand-text: #0a0a0a;
+  --color-brand-card: #ffffff;
+  --color-brand-border: rgba(10, 10, 10, 0.1);
+  --color-brand-muted: rgba(10, 10, 10, 0.5);
+}
+
+.dark {
+  --color-brand-bg: #0a0a0a;
+  --color-brand-text: #f5f5f0;
+  --color-brand-card: #141414;
+  --color-brand-border: rgba(255, 255, 255, 0.1);
+  --color-brand-muted: rgba(255, 255, 255, 0.5);
+}
+
+@theme {
+  --color-luxe-bg: var(--color-brand-bg);
+  --color-luxe-text: var(--color-brand-text);
+  --color-luxe-card: var(--color-brand-card);
+  --color-luxe-border: var(--color-brand-border);
+  --color-luxe-muted: var(--color-brand-muted);
+  
+  --color-luxury-gold: #d4af37;
+  --color-luxury-gold-light: #dfc88b;
+  --color-luxury-gold-dark: #8a6d1d;
+  --color-luxury-white: #f5f5f0;
+  --color-luxury-black: #0a0a0a;
+
+  --font-sans: "Montserrat", "Cairo", sans-serif;
+  --font-serif: "Cinzel", "Cairo", serif;
+  --font-arabic: "Cairo", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-luxe-bg text-luxe-text font-sans antialiased overflow-x-hidden transition-colors duration-300;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-normal;
+  }
+}
+
+html[dir="rtl"] {
+  --font-sans: "Cairo", sans-serif;
+  --font-serif: "Cairo", sans-serif;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: var(--color-brand-bg);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--color-brand-border);
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #d4af37;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}

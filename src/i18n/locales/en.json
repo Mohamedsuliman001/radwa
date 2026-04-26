@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "collections": "Collections",
+    "multimedia": "Multimedia",
+    "about": "About",
+    "contact": "Contact",
+    "search": "Search",
+    "cart": "Cart"
+  },
+  "hero": {
+    "title": "A Fragrance That Reflects You, A Trace That Remains",
+    "subtitle": "Discover a collection of the rarest and most luxurious perfumes tailored to your refined taste, where oriental heritage meets western modernity.",
+    "shopNow": "Shop Now",
+    "explore": "Explore Collection"
+  },
+  "multimedia": {
+    "title": "Multimedia Experience",
+    "desc": "This educational project combines the latest multimedia technologies to provide an immersive visual and auditory experience.",
+    "text": "Text",
+    "textDesc": "Structured text, using elegant fonts supporting both languages for smooth reading.",
+    "images": "Images",
+    "imagesDesc": "High-resolution images with modern extensions (WEBP, JPG) ensuring fast loading.",
+    "video": "Video",
+    "videoDesc": "Modern HTML5 video players showcasing promotional clips in multiple formats.",
+    "audio": "Audio",
+    "audioDesc": "Audio description for our products and a luxurious user-controlled musical experience.",
+    "animation": "Animation",
+    "animationDesc": "Smooth, interactive transition effects using advanced animation libraries.",
+    "threeD": "3D Experience",
+    "threeDDesc": "Interactive 3D representation of a perfume bottle using WebGL technologies."
+  },
+  "products": {
+    "title": "Our Luxurious Collection",
+    "details": "View Details",
+    "addToCart": "Add to Cart",
+    "sar": "LYD",
+    "tabs": {
+      "all": "All",
+      "bestSeller": "Best Sellers",
+      "new": "New Arrivals",
+      "men": "Men",
+      "women": "Women",
+      "unisex": "Unisex",
+      "oriental": "Oriental",
+      "french": "French"
+    },
+    "filters": {
+      "title": "Filter Results",
+      "gender": "Gender",
+      "scentType": "Scent Type",
+      "price": "Price",
+      "priceLowToHigh": "Low to High",
+      "priceHighToLow": "High to Low",
+      "searchPlaceholder": "Search perfume by name..."
+    },
+    "scentTypes": {
+      "woody": "Woody",
+      "floral": "Floral",
+      "vanilla": "Vanilla",
+      "citrus": "Citrus",
+      "leather": "Leather",
+      "sweet": "Sweet",
+      "aquatic": "Aquatic"
+    },
+    "empty": "No products match your filters."
+  },
+  "details": {
+    "topNotes": "Top Notes",
+    "middleNotes": "Middle Notes",
+    "baseNotes": "Base Notes",
+    "price": "Price:",
+    "playAudio": "Play Audio Description",
+    "close": "Close"
+  },
+  "videoSection": {
+    "title": "The Visual Perfume Journey",
+    "desc": "Witness the craftsmanship and fine details in our latest editions."
+  },
+  "audioSection": {
+    "title": "The Aromatic Symphony",
+    "desc": "Listen to the enchanting description of our luxurious perfume worlds.",
+    "play": "Play",
+    "pause": "Pause",
+    "track1": "The Tale of Royal Oud",
+    "track2": "Desert Flowers Journey"
+  },
+  "threeDSection": {
+    "title": "Immersive 3D Experience",
+    "desc": "Drag the 3D model with your mouse to browse the perfume bottle details from all angles."
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "total": "Total:",
+    "remove": "Remove",
+    "clear": "Clear Cart",
+    "added": "Product added to cart",
+    "checkout": "Checkout"
+  },
+  "footer": {
+    "desc": "A Fragrance That Reflects You, A Trace That Remains.",
+    "university": "Applied University Project for Multimedia Technologies 2026."
+  }
+}
